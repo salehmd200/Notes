@@ -7,5 +7,5 @@ Based on this specific vacancy, prioritize these topics:
 5. NCDs: Diabetes, hypertension, cardiovascular risk and continuity of care.
 6. Humanitarian response: Outbreak investigation, IDP influx, mass casualty preparedness.
 7. Logistics: Stock cards, consumption rates, buffer stock, expiry dates, FEFO.
-ICRC: Seven Fundamental Principles, confidentiality, neutrality and humanitarian ethics.
-Reporting: DHIS2, indicators, data quality, MoM and field trip reports.
+8. ICRC: Seven Fundamental Principles, confidentiality, neutrality and humanitarian ethics.
+9. Reporting: DHIS2, indicators, data quality, MoM and field trip reports.
